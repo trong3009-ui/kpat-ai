@@ -3,7 +3,7 @@
     <button class="toggle" aria-label="Mở menu" :aria-expanded="open" @click="open = !open">☰</button>
 
     <router-link to="/" class="logo">
-      <img src="../../../public/KPAT_min.png" alt="KPAT" />
+      <img src="../../assets/KPAT_min.png" alt="KPAT" />
     </router-link>
 
     <nav :class="['menu', { open }]">

@@ -4,7 +4,7 @@
       <h2>Khách hàng là ông chủ trả lương cho chúng tôi</h2>
       <div class="cols">
         <div>
-          <img src="" alt="KPAT" />
+          <img src="../../assets/KPAT_min.png" alt="logo" class="image_logo"/>
           <h3>Công ty cổ phần truyền thông KPAT Media</h3>
           <p>- Mã số doanh nghiệp: 0109860356</p>
           <p>- Địa chỉ: Số nhà 04, LK1 khu đô thị Lộc Ninh, Thị Trấn Chúc Sơn, Huyện Chương Mỹ, Thành phố Hà Nội</p>
@@ -44,4 +44,10 @@ p { margin: 6px 0; }
 a { color: #fff; text-decoration: none; }
 .icons { display: flex; gap: 14px; }
 .copy { background: #8f0000; padding: 10px; text-align: center; font-size: 11px; }
+.image_logo {
+  border: 2px solid #d4af37;
+  border-radius: 8px;
+  padding: 4px;
+  background: #fff;
+}
 </style>

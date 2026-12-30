@@ -1,9 +1,19 @@
 <template>
   <router-link :to="post.link" class="card">
     <div class="thumb">
-      <img :src="post.image" alt="" loading="lazy" />
-      <time :datetime="post.date"><b>{{ day }}</b>Th{{ month }}</time>
+      <img
+        v-if="post.image"
+        :src="post.image"
+        :alt="post.title"
+        loading="lazy"
+      />
+      <span v-else>Chưa có hình ảnh</span>
+
+      <time :datetime="post.date">
+        <b>{{ day }}</b>Th{{ month }}
+      </time>
     </div>
+
     <h3>{{ post.title }}</h3>
     <p>{{ post.excerpt }}</p>
   </router-link>
@@ -14,6 +24,9 @@ import { computed } from 'vue'
 import type { Post } from '@/types'
 
 const props = defineProps<{ post: Post }>()
+
+console.log('Post nhận được:', props.post)
+console.log('Image nhận được:', props.post.image)
 const day = computed(() => Number(props.post.date.slice(8, 10)))
 const month = computed(() => Number(props.post.date.slice(5, 7)))
 </script>

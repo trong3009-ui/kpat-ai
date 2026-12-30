@@ -2,7 +2,7 @@
   <h2 class="section-title">Kho tàng kiến thức</h2>
   <section class="about">
     <div class="inner">
-      <VideoCard title="Giới thiệu KPAT JSC" image="../../public/assets/img/doi-net.png" youtube-id="SufWhZvKFP0" />
+      <VideoCard title="Giới thiệu KPAT JSC" :image="doinetImg" youtube-id="SufWhZvKFP0" />
       <div>
         <h3>Đôi nét về KPAT JSC</h3>
         <p>Chúng tôi là một tập hợp của những con người đa màu sắc đã từng chinh chiến cho nhiều doanh nghiệp từ nhỏ đến lớn về digital marketing và các công ty sử dụng hạ tầng internet để kinh doanh tại Việt Nam.</p>
@@ -16,6 +16,7 @@
 
 <script setup lang="ts">
 import VideoCard from './VideoCard.vue'
+import doinetImg from '../../assets/img/doi-net.png'
 </script>
 
 <style scoped>
