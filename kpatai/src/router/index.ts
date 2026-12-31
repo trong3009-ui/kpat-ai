@@ -18,6 +18,7 @@ export default createRouter({
       children: [
         { path: '', component: HomeView },
         { path: 'thu-vien/:slug', component: ArticleView },
+        { path: 'tin-tuc/:slug', component: ArticleView },
         { path: 'gioi-thieu', component: AboutView },
         { path: 'gioi-thieu/ve-kpat', redirect: '/gioi-thieu' },
         { path: 'dich-vu/:path(.*)*', component: ServicesView },

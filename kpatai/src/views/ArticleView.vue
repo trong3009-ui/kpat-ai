@@ -1,7 +1,7 @@
 <template>
   <div class="page">
     <article v-if="post && article">
-      <small>Thư viện tri thức</small>
+      <small>{{ route.path.startsWith('/tin-tuc/') ? 'Tin tức &amp; sự kiện' : 'Thư viện tri thức' }}</small>
       <h1>{{ post.title }}</h1>
       <img class="hero" :src="post.image" alt="" />
       <details v-if="article.toc.length" open>
@@ -23,10 +23,10 @@ import { useRoute } from 'vue-router'
 import ArticleSidebar from '@/components/base/ArticleSidebar.vue'
 import TheFooter from '@/components/layouts/TheFooter.vue'
 import { articles } from '@/data/articles'
-import { knowledgePosts } from '@/data/posts'
+import { knowledgePosts, newsPosts } from '@/data/posts'
 
 const route = useRoute()
-const post = computed(() => knowledgePosts.find((p) => p.link === route.path))
+const post = computed(() => [...knowledgePosts, ...newsPosts].find((p) => p.link === route.path))
 const article = computed(() => articles[String(route.params.slug)])
 </script>
 

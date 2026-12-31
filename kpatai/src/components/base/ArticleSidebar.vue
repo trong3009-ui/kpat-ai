@@ -2,7 +2,7 @@
   <aside>
     <h2>Danh mục kinh doanh</h2>
     <p v-for="name in products" :key="name">{{ name }}</p>
-    <img :src="getImageUrl('news/anh-cac-dich-vu-kpat.gif')" alt="Các dịch vụ KPAT" />
+    <img :src="getImageUrl('posts/chien-luoc-digital-marketing-4.png')" alt="Các dịch vụ KPAT" />
   </aside>
 </template>
 

@@ -5,6 +5,10 @@ import seo from '@/html/seo-content-strategy.html?raw'
 import affiliate from '@/html/affiliate-marketing.html?raw'
 import brief from '@/html/brief-marketing.html?raw'
 import bannerAds from '@/html/thiet-ke-banner-ads.html?raw'
+import brandIdentity from '@/html/xay-dung-bo-nhan-dien-thuong-hieu.html?raw'
+import segmentation from '@/html/phan-khuc-thi-truong.html?raw'
+import digital from '@/html/tiep-thi-ky-thuat-so.html?raw'
+import marketingStrategy from '@/html/chien-luoc-tiep-thi.html?raw'
 import { getImageUrl } from '@/utils/assets'
 
 const withImages = (html: string) =>
@@ -28,5 +32,9 @@ export const articles: Record<string, Article> = {
   'seo-content-strategy': createArticle(seo),
   'affiliate-marketing': createArticle(affiliate),
   'brief-marketing': createArticle(brief),
-  'thiet-ke-banner-ads': createArticle(bannerAds)
+  'thiet-ke-banner-ads': createArticle(bannerAds),
+  'xay-dung-bo-nhan-dien-thuong-hieu': createArticle(brandIdentity),
+  'phan-khuc-thi-truong': createArticle(segmentation),
+  'tiep-thi-ky-thuat-so': createArticle(digital),
+  'chien-luoc-tiep-thi': createArticle(marketingStrategy),
 }
