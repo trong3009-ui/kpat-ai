@@ -1,9 +1,11 @@
 import type { MenuItem } from '@/types'
+import { services } from './services'
+import { portfolio } from './portfolio'
 
 export const leftMenu: MenuItem[] = [
   { label: 'Giới thiệu', to: '/gioi-thieu', children: [{ label: 'Về KPAT', to: '/gioi-thieu/ve-kpat' }] },
-  { label: 'Dịch vụ', to: '/dich-vu', children: [{ label: 'TikTok Ads', to: '/dich-vu/tiktok-ads' }] },
-  { label: 'Dự án', to: '/du-an', children: [{ label: 'Dự án tiêu biểu', to: '/du-an/tieu-bieu' }] },
+  { label: 'Dịch vụ', to: '/dich-vu', children: services.map((s) => ({ label: s.title, to: s.path })) },
+  { label: 'Dự án', to: '/du-an', children: portfolio.map((g) => ({ label: g.title, to: `/du-an/${g.slug}` })) },
   { label: 'AI – Trí tuệ nhân tạo', to: '/ai' }
 ]
 
