@@ -4,6 +4,7 @@ import HomeView from '@/views/HomeView.vue'
 import ArticleView from '@/views/ArticleView.vue'
 import PostListView from '@/views/PostListView.vue'
 import AboutView from '@/views/AboutView.vue'
+import ContactView from '@/views/ContactView.vue'
 import ServicesView from '@/views/ServicesView.vue'
 import PortfolioView from '@/views/PortfolioView.vue'
 import AiView from '@/views/AiView.vue'
@@ -22,6 +23,7 @@ export default createRouter({
       component: TheContainer,
       children: [
         { path: '', component: HomeView },
+        { path: 'lien-he', component: ContactView },
         { path: 'thu-vien', component: PostListView },
         { path: 'tin-tuc', component: PostListView },
         { path: 'thu-vien/:slug', component: ArticleView },
@@ -33,6 +35,7 @@ export default createRouter({
         { path: 'ai', component: AiView },
         { path: 'goc-chia-se', redirect: '/goc-chia-se/kinh-nghiem' },
         { path: 'goc-chia-se/kinh-nghiem/:slug?', component: ShareView }
+
       ]
     }
   ]

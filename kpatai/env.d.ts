@@ -11,3 +11,7 @@ declare module '*.vue' {
 
   export default component
 }
+
+interface ImportMetaEnv {
+  readonly VITE_CONTACT_URL?: string
+}
