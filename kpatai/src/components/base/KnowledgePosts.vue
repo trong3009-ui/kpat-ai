@@ -1,5 +1,5 @@
 <template>
-  <section class="posts">
+  <section id="tri-thuc" class="posts">
     <h2 class="section-title">Tri thức là tài sản vô giá</h2>
     <div class="row">
       <button aria-label="Bài trước" @click="scroll(-1)">‹</button>
@@ -30,6 +30,5 @@ const scroll = (direction: 1 | -1) => {
 .track { flex: 1; min-width: 0; display: flex; gap: 24px; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 0 6px; scroll-padding: 0 6px; }
 .item { flex: 0 0 calc((100% - 48px) / 3); scroll-snap-align: start; }
 button { border: 0; background: none; font-size: 34px; padding: 0 8px; cursor: pointer; }
-h2 { text-align: center; color: #bb0022;}
 @media (max-width: 768px) { .item { flex-basis: 100%; } }
 </style>

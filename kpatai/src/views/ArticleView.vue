@@ -1,12 +1,13 @@
 <template>
   <div class="page">
     <article v-if="post && article">
+      <button class="back" @click="goBack">‹ Quay lại</button>
       <small>{{ route.path.startsWith('/tin-tuc/') ? 'Tin tức &amp; sự kiện' : 'Thư viện tri thức' }}</small>
       <h1>{{ post.title }}</h1>
       <img class="hero" :src="post.image" alt="" />
       <details v-if="article.toc.length" open>
         <summary>Contents</summary>
-        <router-link v-for="t in article.toc" :key="t.id" :to="{ hash: `#${t.id}` }">{{ t.label }}</router-link>
+        <router-link v-for="t in article.toc" :key="t.id" :to="{ hash: `#${t.id}` }" replace>{{ t.label }}</router-link>
       </details>
       <!-- Chỉ dùng v-html với nội dung tin cậy -->
       <div class="content" v-html="article.html"></div>
@@ -19,18 +20,27 @@
 
 <script setup lang="ts">
 import { computed } from 'vue'
-import { useRoute } from 'vue-router'
+import { useRoute, useRouter } from 'vue-router'
 import ArticleSidebar from '@/components/base/ArticleSidebar.vue'
 import TheFooter from '@/components/layouts/TheFooter.vue'
 import { articles } from '@/data/articles'
 import { knowledgePosts, newsPosts } from '@/data/posts'
 
 const route = useRoute()
+const router = useRouter()
+
+const goBack = () => {
+  // Có trang trước trong web thì lùi lại để giữ vị trí cuộn
+  if (window.history.state?.back) return router.back()
+  // Mở thẳng link bài viết: về đúng mục ở trang chủ
+  router.push({ path: '/', hash: route.path.startsWith('/tin-tuc/') ? '#tin-tuc' : '#tri-thuc' })
+}
 const post = computed(() => [...knowledgePosts, ...newsPosts].find((p) => p.link === route.path))
 const article = computed(() => articles[String(route.params.slug)])
 </script>
 
 <style scoped>
+.back { display: block; margin-bottom: 12px; padding: 0; border: 0; background: none; color: #bb0022; font-weight: 700; cursor: pointer; }
 .page { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 32px; max-width: 992px; margin: 0 auto; padding: 24px 16px; }
 small { text-transform: uppercase; color: #666; font-weight: 700; }
 h1 { margin: 6px 0 24px; font-size: 22px; }

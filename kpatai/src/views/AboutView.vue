@@ -5,7 +5,7 @@
   </header>
 
   <section class="intro">
-    <VideoCard title="Giới thiệu KPAT JSC" :image="getImageUrl('')" youtube-id="VIDEO_ID" />
+    <VideoCard title="Giới thiệu KPAT JSC" :image="getImageUrl('img/doi-net.png')" youtube-id="SufWhZvKFP0" />
     <div>
       <h2>Chúng tôi là ai?</h2>
       <p>Chúng tôi là một tập hợp của những con người đa màu sắc đã từng chinh chiến cho nhiều doanh nghiệp từ nhỏ đến lớn về digital marketing và các công ty sử dụng hạ tầng internet để kinh doanh tại Việt Nam.</p>

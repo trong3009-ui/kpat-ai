@@ -9,6 +9,11 @@ import brandIdentity from '@/html/xay-dung-bo-nhan-dien-thuong-hieu.html?raw'
 import segmentation from '@/html/phan-khuc-thi-truong.html?raw'
 import digital from '@/html/tiep-thi-ky-thuat-so.html?raw'
 import marketingStrategy from '@/html/chien-luoc-tiep-thi.html?raw'
+import digitalStrategy from '@/html/digital-marketing.html?raw'
+import competitive from '@/html/marketing-canh-tranh.html?raw'
+import contentMarketing from '@/html/content-marketing.html?raw'
+import socialMedia from '@/html/tiep-thi-truyen-thong-xa-hoi.html?raw'
+import ecommerce from '@/html/marketing-thuong-mai-dien-tu.html?raw'
 import { getImageUrl } from '@/utils/assets'
 
 const withImages = (html: string) =>
@@ -37,4 +42,9 @@ export const articles: Record<string, Article> = {
   'phan-khuc-thi-truong': createArticle(segmentation),
   'tiep-thi-ky-thuat-so': createArticle(digital),
   'chien-luoc-tiep-thi': createArticle(marketingStrategy),
+  'digital-marketing': createArticle(digitalStrategy),
+  'marketing-canh-tranh': createArticle(competitive),
+  'content-marketing': createArticle(contentMarketing),
+  'tiep-thi-truyen-thong-xa-hoi': createArticle(socialMedia),
+  'marketing-thuong-mai-dien-tu': createArticle(ecommerce),
 }
