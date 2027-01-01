@@ -5,7 +5,7 @@
       <address>
         <h2>Công ty Cổ phần Truyền thông KPAT Media</h2>
         <p>VPĐD: BT13-20, KĐTM, Phú Lương, Hà Đông, Hà Nội</p>
-        <p>Điện thoại: <a href="tel:0918568883">091 856 8883</a></p>
+        <p>Điện thoại: <a href="tel:0977759480">097.775.9480</a></p>
         <p>Email: <a href="mailto:kpatvn@gmail.com">kpatvn@gmail.com</a></p>
       </address>
 
@@ -65,7 +65,7 @@ const submit = async () => {
     status.value = 'success'
   } catch {
     status.value = 'idle'
-    error.value = 'Gửi chưa thành công. Vui lòng thử lại hoặc gọi 091 856 8883.'
+    error.value = 'Gửi chưa thành công. Vui lòng thử lại hoặc gọi 097.775.9480.'
   }
 }
 </script>

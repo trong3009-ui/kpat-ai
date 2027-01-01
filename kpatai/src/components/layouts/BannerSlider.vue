@@ -8,6 +8,7 @@
 
     <button class="arrow prev" aria-label="Ảnh trước" @click="go(current - 1)">‹</button>
     <button class="arrow next" aria-label="Ảnh sau" @click="go(current + 1)">›</button>
+    <router-link class="button" to="/lien-he">Liên hệ tư vấn</router-link>
 
     <div class="dots">
       <button v-for="(b, i) in banners" :key="i" :class="{ active: i === current }"
@@ -46,5 +47,10 @@ onUnmounted(stop)
 .dots { position: absolute; bottom: 14px; left: 0; right: 0; display: flex; justify-content: center; gap: 8px; }
 .dots button { width: 9px; height: 9px; padding: 0; border: 1px solid #fff; border-radius: 50%; background: transparent; cursor: pointer; }
 .dots button.active { background: #fff; }
-@media (max-width: 768px) { .slide img { height: auto; aspect-ratio: 16 / 9; min-height: 0; } }
+.button { position: absolute; bottom: 44px; left: 50%; transform: translateX(-50%); padding: 12px 28px; background: #bb0022; color: #fff; font-weight: 700; text-decoration: none; white-space: nowrap; border-radius: 4px; box-shadow: 0 4px 14px rgba(0, 0, 0, .35); }
+.button:hover { background: #8f0000; }
+@media (max-width: 768px) { 
+  .slide img { height: auto; aspect-ratio: 16 / 9; min-height: 0; }
+  .button { bottom: 30px; padding: 8px 16px; font-size: 13px; }
+  }
 </style>

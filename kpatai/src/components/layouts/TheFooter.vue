@@ -15,6 +15,17 @@
         </div>
         <div>
           <h3>Thông tin liên hệ</h3>
+          <div>
+            <h3>Bản đồ</h3>
+            <iframe
+              class="map"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3726.0577667061953!2d105.76969961193416!3d20.950195190389625!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31345303a87dad35%3A0x62c3635355776388!2zQ8O0bmcgdHkgQ-G7lSBQaOG6p24gVGnhur9wIFRo4buLICYgVHJ1eeG7gW4gVGjDtG5nIEtQQVQ!5e0!3m2!1svi!2s!4v1711621515328!5m2!1svi!2s"
+              title="Bản đồ Công ty KPAT"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              allowfullscreen
+            ></iframe>
+          </div>
           <p><router-link to="/gioi-thieu">- Về chúng tôi</router-link></p>
           <p><router-link to="/lien-he">- Liên hệ</router-link></p>
           <p><router-link to="/doi-tac">- Đối tác chiến lược</router-link></p>
@@ -31,6 +42,11 @@
 
 <script setup lang="ts">
 const icons: string[] = ['facebook-f', 'instagram', 'tiktok', 'twitter', 'pinterest', 'youtube', 'telegram']
+
+const address = 'BT13-20, Khu đô thị mới Phú Lương, Hà Đông, Hà Nội'
+const query = encodeURIComponent(address)
+const mapSrc = `https://www.google.com/maps?q=${query}&hl=vi&z=16&output=embed`
+const mapLink = `https://www.google.com/maps/search/?api=1&query=${query}`
 </script>
 
 <style scoped>
@@ -44,6 +60,8 @@ p { margin: 6px 0; }
 a { color: #fff; text-decoration: none; }
 .icons { display: flex; gap: 14px; }
 .copy { background: #8f0000; padding: 10px; text-align: center; font-size: 11px; }
+.cols { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 20px; }
+.map { display: block; width: 100%; height: 200px; border: 0; border-radius: 8px; }
 .image_logo {
   border: 2px solid #d4af37;
   border-radius: 8px;
